@@ -3,7 +3,7 @@
 **简体中文** | [English](README_EN.md) | [日本語](README_JA.md)
 
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/app_bg.jpg" alt="AzusaBA" width="320">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="AzusaBA" width="160">
 </p>
 
 基于 **LSPosed** 框架的《蔚蓝档案》（Blue Archive / ブルアカ）第三方本地研究插件，通过 IL2CPP Hook 与 ImGui 悬浮面板，提供记忆大厅、本地显示与战斗数值相关的调试功能。

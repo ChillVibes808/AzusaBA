@@ -3,7 +3,7 @@
 [简体中文](README.md) | **English** | [日本語](README_JA.md)
 
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/app_bg.jpg" alt="AzusaBA" width="320">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="AzusaBA" width="160">
 </p>
 
 A third-party local-research module for **Blue Archive** built on the **LSPosed** framework. It uses IL2CPP hooks and an ImGui overlay to provide debugging features related to the Memorial Lobby, client-side display, and battle values.
