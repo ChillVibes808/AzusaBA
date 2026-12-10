@@ -7,10 +7,10 @@ android {
     ndkVersion '27.0.12077973'
 
     defaultConfig {
-        applicationId "com.kai.lobby"
+        applicationId "io.github.wooumj.azusaba"
         minSdkVersion 21
         targetSdkVersion 26
-        versionCode 1
+        versionCode 525
         versionName "5.2.5"
 
         externalNativeBuild {

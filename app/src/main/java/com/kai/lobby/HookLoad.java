@@ -332,7 +332,7 @@ public class HookLoad implements IXposedHookLoadPackage, IXposedHookZygoteInit {
         // 2) LSPosed prefs 通道（部分设备可用）
         try {
             de.robv.android.xposed.XSharedPreferences sp =
-                    new de.robv.android.xposed.XSharedPreferences("com.kai.lobby", "azusa");
+                    new de.robv.android.xposed.XSharedPreferences("io.github.wooumj.azusaba", "azusa");
             sp.reload();
             String m = sp.getString("mode", null);
             if (m != null && m.length() > 0) {

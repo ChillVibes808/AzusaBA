@@ -398,7 +398,7 @@ public class LauncherActivity extends Activity {
         }
         try {
             de.robv.android.xposed.XSharedPreferences xsp =
-                    new de.robv.android.xposed.XSharedPreferences("com.kai.lobby", PREFS);
+                    new de.robv.android.xposed.XSharedPreferences("io.github.wooumj.azusaba", PREFS);
             xsp.makeWorldReadable();
             xsp.reload();
             if (mode.equals(xsp.getString(KEY_MODE, null))) ok = true;
