@@ -2,6 +2,10 @@
 
 [简体中文](README.md) | [English](README_EN.md) | **日本語**
 
+<p align="center">
+  <img src="app/src/main/res/drawable-nodpi/app_bg.jpg" alt="AzusaBA" width="320">
+</p>
+
 **LSPosed** フレームワーク上で動作する『ブルーアーカイブ』（Blue Archive / ブルアカ）向けの非公式ローカル研究用モジュールです。IL2CPP フックと ImGui オーバーレイにより、メモリアルロビー、ローカル表示、戦闘数値に関するデバッグ機能を提供します。
 
 > [!WARNING]
