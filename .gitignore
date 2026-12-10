@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration & signing
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# NDK / native build cache
+.cxx/
+obj/
+
+# Logs, APK and temporary files
+*.log
+*.apk
+*.aab
+captures/

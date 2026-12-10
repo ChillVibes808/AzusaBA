@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.kai.lobby">
+
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="26"/>
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <!-- 写 /sdcard/Azusa/mode.txt 给游戏进程读。
+         注意：绝对不能写 maxSdkVersion —— 设备是 SDK 36，加上会被系统直接忽略该权限，
+         导致 APP 永远写不进 mode.txt（v3.9.0 就是栽在这上面）。 -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+    <application
+        android:label="AzusaBA"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.Light.DarkActionBar">
+
+        <activity
+            android:name="com.kai.lobby.LauncherActivity"
+            android:exported="true"
+            android:label="AzusaBA"
+            android:icon="@mipmap/ic_launcher"
+            android:theme="@android:style/Theme.Material.Light.DarkActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="com.kai.lobby.ModeProvider"
+            android:authorities="com.kai.lobby.mode"
+            android:exported="true"
+            android:enabled="true"/>
+
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true"/>
+
+        <meta-data
+            android:name="xposeddescription"
+            android:value="AzusaBA辅助 · 蔚蓝档案 全记忆大厅 + 全人物解锁"/>
+
+        <meta-data
+            android:name="xposedminversion"
+            android:value="53"/>
+
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposed_scope"/>
+
+    </application>
+
+</manifest>
