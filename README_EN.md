@@ -36,6 +36,7 @@ Considerable effort went into this project. Please do not use my work for profit
 - [FAQ](#faq)
 - [Third-Party Components](#third-party-components)
 - [Disclaimer](#disclaimer)
+- [Community & Support](#community--support)
 
 ---
 
@@ -280,6 +281,17 @@ Copyright and licenses of third-party components belong to their respective auth
 4. This project is not affiliated with or authorized by NEXON, Yostar, or the Blue Archive official team.
 5. The author is not liable for any direct or indirect loss caused by the use of this project.
 6. Please delete the relevant files after downloading or testing, and support the official game.
+
+---
+
+## Community & Support
+
+- QQ Group: `1075743841`
+- Source publisher: ChillVibes808 (QQ: `3924279676`)
+- Website: [白洲梓.top](https://白洲梓.top)
+- Sponsor (optional): [Sponsor page](https://258fk.egioyf.cn/shop/RSB2MQ9R)
+
+> Sponsorship is entirely voluntary and does not affect free access to this project.
 
 ---
 
