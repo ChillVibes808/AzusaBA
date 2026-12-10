@@ -18,8 +18,6 @@ A third-party local-research module for **Blue Archive** built on the **LSPosed*
 
 ## Public Notice
 
-This repository is a modified and optimized public release, intended for open learning and discussion.
-
 This source code is released free of charge for public learning and reference.
 All content is free; no fees are charged.
 Please use it for practice and learning, and do not repackage, resell, or charge for it.
