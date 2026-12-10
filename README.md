@@ -287,7 +287,7 @@ AzusaBA/
 ## 交流与支持
 
 - QQ 群：`1075743841`
-- 源码发布者：ChillVibes808（QQ：`3924279676`）
+- 源码发布者：[ChillVibes808](https://github.com/ChillVibes808)（QQ：`3924279676`）
 - 官网：[白洲梓.top](https://白洲梓.top)
 - 赞助（完全自愿）：[赞助地址](https://258fk.egioyf.cn/shop/RSB2MQ9R)
 
