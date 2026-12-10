@@ -278,4 +278,4 @@ Please report issues via GitHub [Issues](https://github.com/WOOUMJ/AzusaBA/issue
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE), Copyright (c) 2026 MengJian. Third-party components follow their respective licenses.
+This project is licensed under the [MIT License](LICENSE), Copyright (c) 2026 ChillVibes808. Third-party components follow their respective licenses.

@@ -278,4 +278,4 @@ AzusaBA/
 
 ## ライセンス
 
-本プロジェクトは [MIT License](LICENSE) で公開されています。Copyright (c) 2026 MengJian。サードパーティ製コンポーネントはそれぞれのライセンスに従います。
+本プロジェクトは [MIT License](LICENSE) で公開されています。Copyright (c) 2026 ChillVibes808。サードパーティ製コンポーネントはそれぞれのライセンスに従います。

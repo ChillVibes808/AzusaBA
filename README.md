@@ -278,4 +278,4 @@ AzusaBA/
 
 ## 许可
 
-本项目采用 [MIT License](LICENSE) 开源，Copyright (c) 2026 MengJian。第三方组件遵循各自的许可证。
+本项目采用 [MIT License](LICENSE) 开源，Copyright (c) 2026 ChillVibes808。第三方组件遵循各自的许可证。
